@@ -27,7 +27,7 @@ Due to a number of critical version dependencies, please ensure you complete the
 
 **1. Download the Code**  
 Clone this repository to your local machine:  
-`git clone https://github.com/driscollh/JHposture.git`
+`git clone https://github.com/jaeheehui/JH_phd.git`
 
 **2. Create a Python Environment**  
 `conda create -n JHposture python=3.9 -y`  
@@ -48,7 +48,7 @@ Inside your main project folder, create a new subfolder named `models`
 
 **1. 코드 다운로드**  
 이 리포지토리를 로컬 컴퓨터에 복제(Clone)합니다:  
-`git clone https://github.com/driscollh/JHposture.git`
+`git clone https://github.com/jaeheehui/JH_phd.git`
 
 **2. Python 환경 생성**  
 `conda create -n JHposture python=3.9 -y`  
