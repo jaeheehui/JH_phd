@@ -2,6 +2,9 @@
   
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/driscollh)
 
+This code is made by driscollh/JHposture
+Thanks to driscollh
+
 A 2-dimensional pose-estimation software that runs locally on a computer CPU to track interpersonal posture.
 
 컴퓨터 CPU에서 로컬로 실행되어 대인 간의 자세를 추적하는 2차원 자세 추정(Pose-estimation) 소프트웨어입니다.
